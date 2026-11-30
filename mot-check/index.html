@@ -48,7 +48,7 @@
         {
           "@type": "Question",
           "name": "What does the MOT check show?",
-          "acceptedAnswer": { "@type": "Answer", "text": "It shows whether the vehicle has a valid MOT and when it expires, every past MOT test result with its mileage reading, the failures and advisories recorded at each test, the vehicle's tax status, and basic vehicle details such as make, model, colour and fuel type." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Whether the vehicle has a valid MOT and when it expires, every past MOT test result with its mileage reading, the failures and advisories recorded at each test, the vehicle's tax status, and basic vehicle details such as make, model, colour and fuel type." }
         },
         {
           "@type": "Question",
@@ -58,7 +58,27 @@
         {
           "@type": "Question",
           "name": "Why is there no MOT record for my car?",
-          "acceptedAnswer": { "@type": "Answer", "text": "A vehicle under three years old has not had its first MOT yet, so no record exists. Some older vehicles are exempt, and Northern Ireland tests are recorded from 2017. Check the registration for spaces or similar-looking characters, such as 0 and O." }
+          "acceptedAnswer": { "@type": "Answer", "text": "A vehicle under three years old has not had its first MOT yet, so no record exists. Some older vehicles are exempt, and Northern Ireland tests are recorded from 2017. Also check the registration for similar-looking characters, such as 0 and O." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I check a car I am thinking of buying?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The check needs only the registration number, so you can run it on any vehicle, including one you have not bought yet. It is the quickest way to confirm that the vehicle's details match the advert and to see its failures, advisories and mileage before you travel to view it." }
+        },
+        {
+          "@type": "Question",
+          "name": "How far back does the MOT record go?",
+          "acceptedAnswer": { "@type": "Answer", "text": "For cars, motorcycles and vans, the record covers tests done since 2005. Tests for HGVs, trailers, buses and coaches are held from 2018, and Northern Ireland tests from 2017." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need the V5C logbook for this check?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. This check needs only the registration number. The 11-digit number from the V5C logbook is only needed on the official GOV.UK history service, where it unlocks two extras: seeing where each test was done and downloading copies of current and previous certificates." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I check a vehicle tested in Northern Ireland?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Results for tests done in Northern Ireland are included from 2017 onwards. One difference: MOT certificates for Northern Ireland tests cannot be downloaded, and a duplicate for a still-valid certificate has to come from NI Direct instead." }
         }
       ]
     }
@@ -83,7 +103,7 @@
 
 <div class="hero">
 <h1>Free MOT Check by Number Plate</h1>
-<p class="lead">Enter a UK registration to see the MOT status, full test history, mileage, failures and advisories, and tax status, instantly. It doubles as a free car check: the same result confirms the vehicle's identity, its pass rate and how it has been looked after.</p>
+<p class="lead">Enter a UK registration and this free MOT check shows you the vehicle's MOT status and expiry date, its full test history, the mileage recorded at every test, the failures and advisories from each test, and its tax status, straight from official DVSA records. It doubles as a free car check: the same result confirms the vehicle's identity and shows how it has been looked after.</p>
 <form class="check" id="f" autocomplete="off">
 <label class="plate" id="plate">
 <span class="gb" aria-hidden="true">GB</span>
@@ -107,6 +127,7 @@
 
 <main id="main">
 <section><div class="wrap">
+<figure class="article-hero"><img src="../assets/images/mot-history-check-hero.webp" alt="MOT check by number plate: a car on the ramp at a test centre while its record is checked" width="1200" height="675" loading="eager" decoding="async"></figure>
 <h2>At a glance</h2>
 <table>
 <thead>
@@ -164,10 +185,53 @@
 </div></section>
 
 <section><div class="wrap">
+<h2>How to run the check in three steps</h2>
+<ol>
+<li><strong>Type the registration.</strong> Enter the vehicle's number plate in the plate box at the top of this page. If you do not have a plate to hand, the example link under the box loads a sample vehicle instead, so you can see how a result looks.</li>
+<li><strong>Press Check MOT history.</strong> The result loads on this page, starting with two status cards: one for the MOT and one for the tax position.</li>
+<li><strong>Read the status first, then the history.</strong> Below the cards you will find every past test on record, the mileage recorded at each one and anything the tester flagged, oldest to newest.</li>
+</ol>
+</div></section>
+
+<section><div class="wrap">
 <h2>How to read the result</h2>
 <p class="prose">Start with the two status cards. A valid MOT with months left and a taxed status means the vehicle is legal to drive today. Then read the history from the oldest test to the newest: mileage should climb steadily, and the same advisory appearing year after year means a repair that keeps being put off.</p>
 <p class="prose">A single fail is not a red flag on its own, most vehicles fail at some point, usually on cheap items like lamps, tyres and brakes. What matters is the pattern: repeated failures on the same parts, a mileage drop, or a long gap with no tests at all. Our guides explain <a href="../mot-advisories-explained/">what advisories mean</a>, the <a href="../mot-failure-reasons/">most common failure reasons</a>, and what to do about <a href="../wrong-mileage-on-mot-record/">wrong mileage on an MOT record</a>.</p>
 <p class="prose">Buying a used car? Pair this check with our <a href="../check-mot-history-buying-used-car/">used-car MOT checklist</a> before you view it. Only need the tax side? Use the <a href="../car-tax-check/">car tax check</a>, same plate, tax status first.</p>
+<p class="prose">Every test ends in one of two results. A pass means no dangerous or major problems were found, although minor problems and advisories can still be recorded for you to monitor or fix. A fail means at least one dangerous or major problem was listed, and a vehicle with dangerous problems must be repaired before it can be driven again.</p>
+</div></section>
+
+
+<section><div class="wrap">
+<h2>What to do next after your MOT check</h2>
+<p class="prose">What you do next depends on the two status cards at the top of the result. Find your position in the table, then follow the step that matches.</p>
+<table>
+<thead>
+<tr>
+<th>Your result</th>
+<th>What to do next</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>MOT valid, with months left</strong></td>
+<td>Nothing is due now. Note the expiry date, and remember you can book the next test up to a month (minus a day) before it runs out and keep the same renewal date.</td>
+</tr>
+<tr>
+<td><strong>MOT expired</strong></td>
+<td>Do not drive the vehicle or park it on the road. The only exceptions are driving it to a pre-arranged MOT test, or to or from somewhere to be repaired. If the tax is due as well, it cannot be renewed until the vehicle has passed.</td>
+</tr>
+<tr>
+<td><strong>The latest test was a fail</strong></td>
+<td>You can only take the vehicle away if the previous MOT is still valid and no dangerous problems were listed. Otherwise it has to be repaired before it can be driven.</td>
+</tr>
+<tr>
+<td><strong>Untaxed or SORN</strong></td>
+<td>The vehicle must be taxed before it is driven on the road. Our <a href="../car-tax-check/">car tax check</a> page explains the tax position in full.</td>
+</tr>
+</tbody>
+</table>
+<p class="prose">Our guide to <a href="../can-you-drive-without-an-mot/">driving without an MOT</a> sets out the exceptions and the fine of up to £1,000 in full. Not sure how your next due date is worked out? Our guide to <a href="../when-is-my-mot-due/">when your MOT is due</a> explains it, and our guide to <a href="../how-to-book-an-mot-test/">how to book an MOT test</a> covers approved centres and the maximum fee.</p>
 </div></section>
 
 <section><div class="wrap">
@@ -176,12 +240,25 @@
 <details><summary>What does the MOT check show?</summary><p>Whether the vehicle has a valid MOT and when it expires, every past MOT test result with its mileage reading, the failures and advisories recorded at each test, the vehicle's tax status, and basic vehicle details such as make, model, colour and fuel type.</p></details>
 <details><summary>Where does the data come from?</summary><p>The results come from official DVSA MOT records, provided by IsItAGoodCar.com (by Matter Logic). The record covers cars, motorcycles and vans from 2005 onwards.</p></details>
 <details><summary>Why is there no MOT record for my car?</summary><p>A vehicle under three years old has not had its first MOT yet, so no record exists. Some older vehicles are exempt, and Northern Ireland tests are recorded from 2017. Also check the registration for similar-looking characters, such as 0 and O.</p></details>
-<p class="cap" style="margin-top:12px">Last reviewed: November 2026.</p>
+<details><summary>Can I check a car I am thinking of buying?</summary><p>Yes. The check needs only the registration number, so you can run it on any vehicle, including one you have not bought yet. It is the quickest way to confirm that the vehicle's details match the advert and to see its failures, advisories and mileage before you travel to view it.</p></details>
+<details><summary>How far back does the MOT record go?</summary><p>For cars, motorcycles and vans, the record covers tests done since 2005. Tests for HGVs, trailers, buses and coaches are held from 2018, and Northern Ireland tests from 2017.</p></details>
+<details><summary>Do I need the V5C logbook for this check?</summary><p>No. This check needs only the registration number. The 11-digit number from the V5C logbook is only needed on the official GOV.UK history service, where it unlocks two extras: seeing where each test was done and downloading copies of current and previous certificates.</p></details>
+<details><summary>Can I check a vehicle tested in Northern Ireland?</summary><p>Yes. Results for tests done in Northern Ireland are included from 2017 onwards. One difference: MOT certificates for Northern Ireland tests cannot be downloaded, and a duplicate for a still-valid certificate has to come from NI Direct instead.</p></details>
+<p class="prose">Whatever the result shows, this MOT check is instant and free, so it is worth running before you drive, buy or tax any vehicle: the status tells you whether the vehicle is legal today, and the history shows what it is likely to need next.</p>
+<div class="sources">
+<h3>Official sources &amp; references</h3>
+<ul>
+<li><a href="https://www.gov.uk/check-mot-status" target="_blank" rel="noopener">GOV.UK: Check the MOT status of a vehicle</a></li>
+<li><a href="https://www.gov.uk/check-mot-history" target="_blank" rel="noopener">GOV.UK: Check the MOT history of a vehicle</a></li>
+<li><a href="https://www.gov.uk/getting-an-mot" target="_blank" rel="noopener">GOV.UK: Getting an MOT</a></li>
+</ul>
+</div>
+<p class="cap" style="margin-top:12px">Last reviewed: December 2026.</p>
 </div></section>
 </main>
 
 <footer><div class="wrap">
-<p>Independent guide, not affiliated with GOV.UK or the DVSA. Vehicle data comes from official DVSA records. Last reviewed: November 2026.</p>
+<p>Independent guide, not affiliated with GOV.UK or the DVSA. Vehicle data comes from official DVSA records. Last reviewed: December 2026.</p>
 <ul>
 <li><a href="https://www.gov.uk/check-mot-history" target="_blank" rel="noopener">GOV.UK MOT history</a></li>
 <li><a href="https://www.gov.uk/check-mot-status" target="_blank" rel="noopener">GOV.UK MOT status</a></li>
