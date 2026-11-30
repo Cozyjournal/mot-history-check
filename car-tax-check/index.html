@@ -48,7 +48,7 @@
         {
           "@type": "Question",
           "name": "What does the tax check show?",
-          "acceptedAnswer": { "@type": "Answer", "text": "It shows whether the vehicle is taxed, untaxed or declared off the road (SORN), and the date the tax is next due. The same result also shows the vehicle's MOT status and expiry date, plus its make, model, colour and fuel type." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Whether the vehicle is taxed, untaxed or declared off the road (SORN), and the date the tax is next due. The same result also shows the vehicle's MOT status and expiry date, plus its make, model, colour and fuel type." }
         },
         {
           "@type": "Question",
@@ -59,6 +59,26 @@
           "@type": "Question",
           "name": "What happens if a vehicle is untaxed?",
           "acceptedAnswer": { "@type": "Answer", "text": "An untaxed vehicle must not be driven or parked on a public road unless it is being taken to a pre-booked MOT test. The registered keeper can be fined, and the vehicle can be clamped or impounded. Tax it online with the reference number from the V5C logbook or the reminder letter, or declare it SORN if it is kept off the road." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I check the tax on a car I do not own?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The check needs only the registration number, so you can check a car you are thinking of buying, or any other UK vehicle. It reads the vehicle's record only: it never shows the keeper's name or address." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does vehicle tax transfer when I buy a car?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Tax does not transfer with the vehicle. When the seller tells DVLA the car is sold, their tax is cancelled and they are refunded for any full months left. As the buyer, you must tax the car in your name before you drive it away, using the reference number on the green new keeper slip from the log book." }
+        },
+        {
+          "@type": "Question",
+          "name": "I have just taxed the vehicle but the check still shows it as untaxed. Why?",
+          "acceptedAnswer": { "@type": "Answer", "text": "GOV.UK says it can take up to 2 working days for the records to update once a tax or SORN application has been approved. Keep your payment confirmation and run the check again after that; if the status is still wrong, contact DVLA." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I pay for vehicle tax?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Through GOV.UK's tax service, by phone or at a Post Office that deals with vehicle tax, using a reference number from your V5C log book, a tax reminder letter or the green new keeper slip. You can pay by debit or credit card, or set up a Direct Debit monthly, every 6 months or yearly. Monthly and 6-monthly Direct Debits cost 5% more; a Direct Debit cannot be set up by phone." }
         }
       ]
     }
@@ -83,7 +103,7 @@
 
 <div class="hero">
 <h1>Free Car Tax Check by Number Plate</h1>
-<p class="lead">Enter a UK registration to see whether the vehicle is taxed, untaxed or declared SORN, when the tax is next due, and its MOT status in the same result.</p>
+<p class="lead">Run a free car tax check on any UK registration to see whether the vehicle is taxed, untaxed or declared SORN, when the tax is next due, and its MOT status in the same result.</p>
 <form class="check" id="f" autocomplete="off">
 <label class="plate" id="plate">
 <span class="gb" aria-hidden="true">GB</span>
@@ -107,6 +127,7 @@
 
 <main id="main">
 <section><div class="wrap">
+<figure class="article-hero"><img src="../assets/images/mot-history-check-hero.webp" alt="Car tax check by number plate: a car being checked against its official tax record" width="1200" height="675" loading="eager" decoding="async"></figure>
 <h2>At a glance</h2>
 <table>
 <thead>
@@ -143,8 +164,15 @@
 </tbody>
 </table>
 
+<h2>How to run this car tax check in three steps</h2>
+<p class="prose">The check at the top of this page reads the same official record as the DVLA's own service, and it takes under a minute:</p>
+<p class="prose"><strong>1. Type the registration.</strong> Enter the number plate exactly as it appears on the vehicle. Nothing else is needed: no log book, no reference number, no account.</p>
+<p class="prose"><strong>2. Check the vehicle details match.</strong> The result shows the make, model, colour and fuel type held on the record. If those do not match the vehicle in front of you, the registration was probably typed in wrong, so check it and run the check again.</p>
+<p class="prose"><strong>3. Read the tax status and the MOT line.</strong> The result gives one of the three statuses explained below, the date the tax is next due, and the vehicle's MOT status and expiry date alongside it.</p>
+<p class="prose">Just taxed the vehicle, or just made a SORN, and the result has not changed? GOV.UK says it can take up to 2 working days for the records to update once an application has been approved, so keep the confirmation and check again after that.</p>
+
 <h2>What the three tax statuses mean</h2>
-<p class="prose">Every UK vehicle sits in one of these three states. The check reads the current one straight from the official record.</p>
+<p class="prose">Every UK vehicle sits in one of these three states, and this car tax check reads the current one straight from the official record.</p>
 <div class="grid">
 <div class="tile"><h3>Taxed</h3><p>The vehicle is taxed up to the due date shown. It can be driven and parked on public roads, as long as it also has a valid MOT (if it needs one) and insurance.</p></div>
 <div class="tile"><h3>Untaxed</h3><p>The tax has run out and no SORN is in place. The vehicle must not be driven or kept on a public road. The keeper risks a fine, and the vehicle can be clamped or impounded.</p></div>
@@ -158,6 +186,7 @@
 <p class="prose">You cannot tax a vehicle that needs an MOT but does not have a valid one, the tax service checks the MOT record before it lets you pay. That is why this result shows both together: if the tax is due soon and the MOT has expired, book the MOT first, then tax the vehicle as soon as it passes.</p>
 <p class="prose">Buying a used car? Tax does <strong>not</strong> transfer with the vehicle, it ends when the car is sold, and the buyer must tax it before driving away. Check the status here before you view, then run the full <a href="../mot-check/">MOT check</a> to read its test history.</p>
 <p class="prose">How much the tax will be depends on the vehicle's first registration date and CO2 emissions, and the rates change each April, GOV.UK shows the exact amount when you tax it. This check shows the status and due date, never a guessed price.</p>
+<p class="prose">When the tax is due, you pay DVLA through GOV.UK's tax service, by phone or at a Post Office that deals with vehicle tax. You need a reference number from your V5C log book (it must be in your name), a recent tax reminder letter, or the green new keeper slip if you have just bought the vehicle. Payment is by debit or credit card, or by Direct Debit monthly, every 6 months or yearly; monthly and 6-monthly Direct Debits carry a 5% surcharge, and a Direct Debit cannot be set up by phone.</p>
 </div></section>
 
 <section><div class="wrap">
@@ -166,12 +195,25 @@
 <details><summary>What does the tax check show?</summary><p>Whether the vehicle is taxed, untaxed or declared off the road (SORN), and the date the tax is next due. The same result also shows the vehicle's MOT status and expiry date, plus its make, model, colour and fuel type.</p></details>
 <details><summary>Does the check show how much tax I have to pay?</summary><p>No. The check shows the tax status and due date, not the amount. How much you pay depends on when the vehicle was first registered and its CO2 emissions, and rates change each April. GOV.UK shows the exact amount when you tax the vehicle.</p></details>
 <details><summary>What happens if a vehicle is untaxed?</summary><p>An untaxed vehicle must not be driven or parked on a public road unless it is being taken to a pre-booked MOT test. The registered keeper can be fined, and the vehicle can be clamped or impounded. Tax it online with the reference number from the V5C logbook or the reminder letter, or declare it SORN if it is kept off the road.</p></details>
-<p class="cap" style="margin-top:12px">Last reviewed: November 2026.</p>
+<details><summary>Can I check the tax on a car I do not own?</summary><p>Yes. The check needs only the registration number, so you can check a car you are thinking of buying, or any other UK vehicle. It reads the vehicle's record only: it never shows the keeper's name or address.</p></details>
+<details><summary>Does vehicle tax transfer when I buy a car?</summary><p>No. Tax does not transfer with the vehicle. When the seller tells DVLA the car is sold, their tax is cancelled and they are refunded for any full months left. As the buyer, you must tax the car in your name before you drive it away, using the reference number on the green new keeper slip from the log book.</p></details>
+<details><summary>I have just taxed the vehicle but the check still shows it as untaxed. Why?</summary><p>GOV.UK says it can take up to 2 working days for the records to update once a tax or SORN application has been approved. Keep your payment confirmation and run the check again after that; if the status is still wrong, contact DVLA.</p></details>
+<details><summary>How do I pay for vehicle tax?</summary><p>Through GOV.UK's tax service, by phone or at a Post Office that deals with vehicle tax, using a reference number from your V5C log book, a tax reminder letter or the green new keeper slip. You can pay by debit or credit card, or set up a Direct Debit monthly, every 6 months or yearly. Monthly and 6-monthly Direct Debits cost 5% more; a Direct Debit cannot be set up by phone.</p></details>
+<p class="prose">Whatever the result shows, a car tax check takes seconds and costs nothing, so it is worth running before you buy, sell or drive any vehicle: the status tells you whether the vehicle is legal on the road today, and the due date tells you what happens next.</p>
+<div class="sources">
+<h3>Official sources &amp; references</h3>
+<ul>
+<li><a href="https://www.gov.uk/check-vehicle-tax" target="_blank" rel="noopener">GOV.UK: Check if a vehicle is taxed</a></li>
+<li><a href="https://www.gov.uk/vehicle-tax" target="_blank" rel="noopener">GOV.UK: Tax your vehicle</a></li>
+<li><a href="https://www.gov.uk/vehicle-tax-direct-debit" target="_blank" rel="noopener">GOV.UK: Vehicle tax Direct Debit payments</a></li>
+</ul>
+</div>
+<p class="cap" style="margin-top:12px">Last reviewed: December 2026.</p>
 </div></section>
 </main>
 
 <footer><div class="wrap">
-<p>Independent guide, not affiliated with GOV.UK or the DVSA. Vehicle data comes from official DVSA records. Last reviewed: November 2026.</p>
+<p>Independent guide, not affiliated with GOV.UK or the DVSA. Vehicle data comes from official DVSA records. Last reviewed: December 2026.</p>
 <ul>
 <li><a href="https://www.gov.uk/check-mot-history" target="_blank" rel="noopener">GOV.UK MOT history</a></li>
 <li><a href="https://www.gov.uk/vehicle-tax" target="_blank" rel="noopener">GOV.UK vehicle tax</a></li>
