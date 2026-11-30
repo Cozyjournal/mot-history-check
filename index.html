@@ -46,7 +46,7 @@
           "name": "Is checking MOT history free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. The official GOV.UK MOT history service is free and only needs the vehicle's registration number."
+            "text": "Yes. Checking is free on the official GOV.UK service and on this site, and both need only the vehicle's registration number. Be cautious of sites that charge for a basic MOT check."
           }
         },
         {
@@ -54,23 +54,31 @@
           "name": "How far back does MOT history go?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For cars, motorcycles and vans, GOV.UK shows tests done since 2005. HGVs, trailers, buses and coaches go back to 2018, and Northern Ireland results start in 2017."
+            "text": "Cars, motorcycles and vans: tests since 2005. HGVs, trailers, buses and coaches: since 2018. Northern Ireland results start in 2017."
           }
         },
         {
           "@type": "Question",
-          "name": "Do I need the V5C logbook to check MOT history?",
+          "name": "Do I need the V5C logbook?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No for the test results, which only need the number plate. To see where each test was done, GOV.UK asks for the 11-digit reference number from the V5C."
+            "text": "No, not for the test results, which only need the number plate. To see where each test was done, GOV.UK asks for the 11-digit reference number from the V5C."
           }
         },
         {
           "@type": "Question",
-          "name": "How early can I get an MOT without losing my renewal date?",
+          "name": "Can I get an MOT early without losing my renewal date?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can take the test up to a month (minus a day) before the current certificate expires and keep the same renewal date."
+            "text": "Yes. You can take the test up to a month (minus a day) before the current certificate expires and keep the same renewal date."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if my vehicle fails with a dangerous defect?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You must not drive it on public roads until it is repaired, even if the previous MOT certificate is still valid."
           }
         },
         {
@@ -78,7 +86,7 @@
           "name": "How long is a SORN valid for?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A SORN does not run out after a year. It stays in force until the vehicle is taxed, sold or scrapped, so there is nothing to renew."
+            "text": "A SORN does not run out after a year. It stays in force until the vehicle is taxed, sold or scrapped, so there is nothing to renew. Full rules: SORN car MOT rules."
           }
         },
         {
@@ -86,7 +94,7 @@
           "name": "Can you insure a car without an MOT?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Insurers will cover a car with no MOT, but you still cannot tax it or drive it, except to a pre-booked MOT test."
+            "text": "Yes. Insurers will cover a car with no MOT, but you still cannot tax it or drive it, except to a pre-booked MOT test. Details: tax or insure a car without an MOT."
           }
         },
         {
@@ -94,15 +102,7 @@
           "name": "Can I drive a SORN car to an MOT test?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. A SORN vehicle can be driven to and from a pre-booked MOT test without tax, as long as it is insured."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the fine for driving without an MOT?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Driving without a valid MOT can lead to a fine of up to £1,000. Separately, driving a vehicle in a dangerous condition carries fines up to £2,500 and 3 penalty points."
+            "text": "Yes. A SORN vehicle can be driven to and from a pre-booked MOT test without tax, as long as it is insured. See SORN and MOT rules."
           }
         }
       ]
@@ -143,7 +143,7 @@
 
 <div class="hero">
 <h1>Check MOT History by Number Plate</h1>
-<p class="lead">Enter a number plate and see the full DVSA record in seconds: MOT status and expiry date, every past pass and fail, advisories, mileage history and tax status, explained in plain English.</p>
+<p class="lead">Enter a number plate above and you can check MOT history for any UK vehicle in seconds: its MOT status and expiry date, every past pass and fail, advisories, mileage history and tax status, all from the official DVSA record and explained in plain English. The check is free, and you do not need the V5C logbook or the owner's permission.</p>
 <form class="check" id="f" autocomplete="off">
 <label class="plate" id="plate">
 <span class="gb" aria-hidden="true">GB</span>
@@ -166,7 +166,7 @@
 </header>
 
 <main id="main">
-<div class="wrap"><figure class="article-hero"><img src="assets/images/mot-history-check-hero.webp" alt="UK car with a glowing timeline of passed MOT tests above it" width="1200" height="675" fetchpriority="high" decoding="async"></figure></div>
+<div class="wrap"><figure class="article-hero"><img src="assets/images/mot-history-check-hero.webp" alt="Check MOT history results for a UK car, shown as a timeline of past tests" width="1200" height="675" fetchpriority="high" decoding="async"></figure></div>
 <section id="read"><div class="wrap">
 <h2>What an MOT record shows</h2>
 <p class="prose">Every test is stored against the number plate. For cars, motorcycles and vans the online record goes back to 2005.</p>
@@ -186,13 +186,40 @@
 </div></section>
 
 
+<section id="facts"><div class="wrap">
+<h2>Key MOT facts</h2>
+<table>
+<tr><th>First MOT</th><td>3 years after first registration in England, Scotland and Wales. 4 years in Northern Ireland.</td></tr>
+<tr><th>After that</th><td>Every 12 months.</td></tr>
+<tr><th>Testing early</th><td>Up to a month (minus a day) before expiry keeps the same renewal date.</td></tr>
+<tr><th>Maximum fee, car</th><td>£54.85. Many test centres charge less.</td></tr>
+<tr><th>No valid MOT</th><td>Fine of up to £1,000. Separately, driving a vehicle in a dangerous condition can mean up to £2,500 and 3 penalty points.</td></tr>
+<tr><th>Exemptions</th><td>Most vehicles first registered over 40 years ago and not substantially changed.</td></tr>
+<tr><th>Record coverage</th><td>Cars, motorcycles, vans: since 2005. HGVs, trailers, buses, coaches: since 2018. Northern Ireland: since 2017.</td></tr>
+</table>
+<p class="cap" style="margin-top:12px">Source: GOV.UK. Check <a href="https://www.gov.uk/check-mot-history" target="_blank" rel="noopener">gov.uk/check-mot-history</a> for the latest rules.</p>
+</div></section>
+
+
 <section id="status-vs-history"><div class="wrap">
 <h2>MOT status vs MOT history: what is the difference?</h2>
 <p class="prose"><strong>MOT status</strong> tells you whether a vehicle has a valid MOT today. <strong>MOT history</strong> is the full record of every past test. The status tells you if the car is legal to drive now; the history tells you how it has been looked after.</p>
 <div class="grid">
 <div class="tile"><h3>MOT status</h3><p>Valid or expired right now, the exact expiry date, and how many days are left. This is what you check before driving or taxing a vehicle. See <a href="when-is-my-mot-due/">when your MOT is due</a>.</p></div>
-<div class="tile"><h3>MOT history</h3><p>Every test since 2005: pass or fail results, mileage readings, failures and advisories. This is what you study before buying a used car. See <a href="what-does-mot-history-show/">what an MOT history shows</a>.</p></div>
+<div class="tile"><h3>MOT history</h3><p>Every test since 2005: pass or fail results, mileage readings, failures and advisories. This is the record you study before buying a used car, and it is why it pays to check MOT history rather than trust the latest certificate alone. See <a href="what-does-mot-history-show/">what an MOT history shows</a>.</p></div>
 </div>
+</div></section>
+
+<section id="how-to"><div class="wrap">
+<h2>How to check MOT history on GOV.UK</h2>
+<p class="prose">There are two free ways to check MOT history: the checker at the top of this page, which reads the same DVSA record, or the "Check the MOT history of a vehicle" service on GOV.UK itself. Both need only the registration number, and neither asks you to sign up or create an account.</p>
+<div class="grid">
+<div class="tile"><h3>1. Enter the registration number</h3><p>Type the number plate into the checker above, or into the GOV.UK service. That is all the check needs to find the vehicle.</p></div>
+<div class="tile"><h3>2. Confirm the vehicle</h3><p>Check that the make and colour shown match the vehicle in front of you. A mismatch can mean cloned plates, so stop and ask questions.</p></div>
+<div class="tile"><h3>3. Read each test</h3><p>Work through the results in order: pass or fail, the mileage recorded, the failure reasons and advisories, and when the next MOT is due.</p></div>
+<div class="tile"><h3>4. Unlock the extras with the V5C</h3><p>For tests in England, Scotland and Wales, the 11-digit reference number from the V5C log book also shows where each test was done and lets you download current and previous certificates.</p></div>
+</div>
+<p class="prose" style="margin-top:18px">Records cover cars, motorcycles and vans tested since 2005, HGVs, trailers, buses and coaches since 2018, and Northern Ireland tests since 2017. Our <a href="how-to-check-mot-history/">full step-by-step guide</a> walks through the check in more detail, including what to do if a result looks wrong.</p>
 </div></section>
 
 <section id="buying"><div class="wrap">
@@ -218,23 +245,22 @@
 </div>
 </div></section>
 
-<section id="facts"><div class="wrap">
-<h2>Key MOT facts</h2>
-<table>
-<tr><th>First MOT</th><td>3 years after first registration in England, Scotland and Wales. 4 years in Northern Ireland.</td></tr>
-<tr><th>After that</th><td>Every 12 months.</td></tr>
-<tr><th>Testing early</th><td>Up to a month (minus a day) before expiry keeps the same renewal date.</td></tr>
-<tr><th>Maximum fee, car</th><td>£54.85. Many test centres charge less.</td></tr>
-<tr><th>No valid MOT</th><td>Fine of up to £1,000. Separately, driving a vehicle in a dangerous condition can mean up to £2,500 and 3 penalty points.</td></tr>
-<tr><th>Exemptions</th><td>Most vehicles first registered over 40 years ago and not substantially changed.</td></tr>
-<tr><th>Record coverage</th><td>Cars, motorcycles, vans: since 2005. HGVs, trailers, buses, coaches: since 2018. Northern Ireland: since 2017.</td></tr>
-</table>
-<p class="cap" style="margin-top:12px">Source: GOV.UK. Check <a href="https://www.gov.uk/check-mot-history" target="_blank" rel="noopener">gov.uk/check-mot-history</a> for the latest rules.</p>
+
+
+<section id="limits"><div class="wrap">
+<h2>What the record does not show</h2>
+<p class="prose">An MOT record is powerful, but it has clear limits. When you check MOT history you will not see:</p>
+<div class="grid">
+<div class="tile"><h3>Finance, write-offs and theft</h3><p>Outstanding finance, insurance write-off categories and stolen markers sit on separate databases. A paid vehicle history check covers those.</p></div>
+<div class="tile"><h3>Service history</h3><p>The record shows test days only. Servicing, repairs and invoices between tests are not part of it, however tidy the results look.</p></div>
+<div class="tile"><h3>Engine, clutch and gearbox</h3><p>The MOT test does not cover the condition of the engine, clutch or gearbox, so a clean pass says nothing about any of them.</p></div>
+<div class="tile"><h3>Condition between tests</h3><p>Each entry is a snapshot of one day. A car can pass in the morning and develop a fault the same afternoon.</p></div>
+</div>
+<p class="prose" style="margin-top:18px">That is why the record works best alongside the V5C, the service history and a proper look at the vehicle itself. Our guide to <a href="check-mot-history-buying-used-car/">MOT checks when buying a used car</a> shows how to combine them.</p>
 </div></section>
 
-
 <section id="statistics"><div class="wrap">
-<h2>MOT pass and fail statistics (2025&ndash;26)</h2>
+<h2>MOT pass and fail statistics (2025/26)</h2>
 <p class="prose">In the year to March 2026, the DVSA recorded 33.3 million MOT tests on cars and light vans in Great Britain. More than one in four vehicles arrived with a fault serious enough to fail.</p>
 <table>
 <tr><th>Tests carried out</th><td>33.3 million (cars and light vans, Great Britain)</td></tr>
@@ -251,7 +277,7 @@
 <tr><th>Tyres</th><td>12.9%</td></tr>
 </table>
 <p class="prose" style="margin-top:18px">Most of the top failures are cheap to check before the test. Work through our <a href="pre-mot-checklist/">pre-MOT checklist</a> and read the <a href="mot-failure-reasons/">most common MOT failure reasons</a> in full.</p>
-<p class="cap" style="margin-top:12px">Source: DVSA, MOT testing data for Great Britain, financial year 2025&ndash;26 (GOV.UK).</p>
+<p class="cap" style="margin-top:12px">Source: DVSA, MOT testing data for Great Britain, financial year 2025/26 (GOV.UK).</p>
 </div></section>
 
 <section id="guides"><div class="wrap">
@@ -275,15 +301,16 @@
 
 <section id="faq-section"><div class="wrap">
 <h2>Questions people ask</h2>
-<details><summary>Is checking MOT history free?</summary><p>Yes. The official GOV.UK service is free and needs only the registration number. Be cautious of sites that charge for a basic MOT check.</p></details>
+<details><summary>Is checking MOT history free?</summary><p>Yes. Checking is free on the official GOV.UK service and on this site, and both need only the vehicle's registration number. Be cautious of sites that charge for a basic MOT check.</p></details>
 <details><summary>How far back does MOT history go?</summary><p>Cars, motorcycles and vans: tests since 2005. HGVs, trailers, buses and coaches: since 2018. Northern Ireland results start in 2017.</p></details>
-<details><summary>Do I need the V5C logbook?</summary><p>Not for the results, which only need the number plate. To see where each test was done, GOV.UK asks for the 11-digit reference number from the V5C.</p></details>
-<details><summary>Can I get an MOT early without losing my renewal date?</summary><p>Yes, up to a month (minus a day) before the current certificate expires.</p></details>
+<details><summary>Do I need the V5C logbook?</summary><p>No, not for the test results, which only need the number plate. To see where each test was done, GOV.UK asks for the 11-digit reference number from the V5C.</p></details>
+<details><summary>Can I get an MOT early without losing my renewal date?</summary><p>Yes. You can take the test up to a month (minus a day) before the current certificate expires and keep the same renewal date.</p></details>
 <details><summary>What happens if my vehicle fails with a dangerous defect?</summary><p>You must not drive it on public roads until it is repaired, even if the previous MOT certificate is still valid.</p></details>
 <details><summary>How long is a SORN valid for?</summary><p>A SORN does not run out after a year. It stays in force until the vehicle is taxed, sold or scrapped, so there is nothing to renew. Full rules: <a href="sorn-car-mot-rules/">SORN car MOT rules</a>.</p></details>
 <details><summary>Can you insure a car without an MOT?</summary><p>Yes. Insurers will cover a car with no MOT, but you still cannot tax it or drive it, except to a pre-booked MOT test. Details: <a href="tax-or-insure-car-without-mot/">tax or insure a car without an MOT</a>.</p></details>
 <details><summary>Can I drive a SORN car to an MOT test?</summary><p>Yes. A SORN vehicle can be driven to and from a pre-booked MOT test without tax, as long as it is insured. See <a href="sorn-car-mot-rules/">SORN and MOT rules</a>.</p></details>
 <p style="margin-top:24px"><a href="faq/">Read all 15 frequently asked questions &rarr;</a></p>
+<p class="prose" style="margin-top:18px">One last thing worth knowing: you can check MOT history for any UK vehicle, not just your own, and it costs nothing. If the record raises a question this page does not answer, the <a href="faq/">full FAQ</a> covers the SORN, tax and driving rules in more depth.</p>
 </div></section>
 </main>
 
