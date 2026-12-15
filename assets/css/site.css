@@ -1,17 +1,29 @@
+/* MOT History Check - GOV.UK-inspired light theme (Option A, 2026-12-16)
+   Palette: black header #0B0C0C, white bg, text #0B0C0C, links #1D70B8,
+   green button #00703C, grey band #F3F2F1, yellow focus #FFDD00, plate #FFC800.
+   Independent guide: no crown logo, no official GOV.UK branding. */
 :root {
-  --void: #070d1a;
-  --panel: rgba(255, 255, 255, 0.045);
-  --line: rgba(140, 180, 255, 0.2);
-  --ink: #e9f0ff;
-  --muted: #9aabc9;
-  --cyan: #3de0ff;
+  --black: #0b0c0c;
+  --ink: #0b0c0c;
+  --muted: #505a5f;
+  --blue: #1d70b8;
+  --blue-dark: #003078;
+  --green: #00703c;
+  --green-dark: #005a30;
+  --grey: #f3f2f1;
+  --line: #b1b4b6;
+  --focus: #ffdd00;
   --plate: #ffc800;
-  --pass: #3ddc84;
-  --fail: #ff6b6b;
-  --warn: #ffc857;
-  --head: "Sora", "Arial Narrow", Arial, sans-serif;
-  --body: "Figtree", system-ui, -apple-system, BlinkMacSystemFont, Arial, sans-serif;
-  --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+  --pass: #00703c;
+  --fail: #d4351c;
+  --warn: #935705;
+  --head: Arial, Helvetica, sans-serif;
+  --body: Arial, Helvetica, sans-serif;
+  --mono: ui-monospace, Consolas, "Liberation Mono", monospace;
+  /* legacy variable names kept for inline styles */
+  --void: #ffffff;
+  --panel: #f3f2f1;
+  --cyan: #1d70b8;
   box-sizing: border-box;
 }
 
@@ -22,57 +34,62 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 70px;
-  background: var(--void);
+  background: #ffffff;
 }
 
 body {
   margin: 0;
   color: var(--ink);
-  font: 18px/1.65 var(--body);
+  font: 19px/1.47 var(--body);
   padding-bottom: env(safe-area-inset-bottom, 0);
-  background: radial-gradient(900px 500px at 78% -80px, rgba(61, 224, 255, 0.16), transparent 70%),
-              linear-gradient(rgba(140, 180, 255, 0.05) 1px, transparent 1px) 0 0 / 48px 48px,
-              linear-gradient(90deg, rgba(140, 180, 255, 0.05) 1px, transparent 1px) 0 0 / 48px 48px,
-              var(--void);
+  background: #ffffff;
 }
 
 h1, h2, h3, h4 {
   font-family: var(--head);
   line-height: 1.15;
   margin: 0 0 0.5em;
-  letter-spacing: -0.01em;
   color: var(--ink);
 }
 
 h1 {
-  font-size: clamp(2.3rem, 6.4vw, 4.2rem);
-  font-weight: 800;
+  font-size: clamp(2rem, 5.5vw, 3rem);
+  font-weight: 700;
 }
 
 h2 {
-  font-size: clamp(1.7rem, 4vw, 2.4rem);
-  font-weight: 800;
+  font-size: clamp(1.6rem, 3.6vw, 2.25rem);
+  font-weight: 700;
   margin-top: 1.2em;
+  scroll-margin-top: 90px;
 }
 
 h3 {
-  font-size: 1.25rem;
-  font-weight: 600;
+  font-size: 1.4rem;
+  font-weight: 700;
 }
 
 a {
-  color: var(--cyan);
+  color: var(--blue);
   text-decoration: underline;
-  text-underline-offset: 3px;
+  text-underline-offset: 2px;
 }
 
 a:hover {
-  filter: brightness(1.15);
+  color: var(--blue-dark);
+  text-decoration-thickness: 3px;
+}
+
+a:visited {
+  color: #4c2c92;
 }
 
 :focus-visible {
-  outline: 3px solid var(--cyan);
-  outline-offset: 3px;
+  outline: 3px solid transparent;
+  color: var(--black);
+  background-color: var(--focus);
+  box-shadow: 0 -2px var(--focus), 0 4px var(--black);
+  text-decoration: none;
 }
 
 /* Accessibility Skip Link */
@@ -80,13 +97,12 @@ a:hover {
   position: absolute;
   top: -120px;
   left: 16px;
-  background: var(--cyan);
-  color: #04121c;
+  background: var(--focus);
+  color: var(--black);
   padding: 12px 20px;
   font-family: var(--head);
-  font-weight: 800;
+  font-weight: 700;
   font-size: 0.95rem;
-  border-radius: 8px;
   z-index: 10000;
   text-decoration: none;
   transition: top 0.2s ease;
@@ -97,14 +113,14 @@ a:hover {
 }
 
 .wrap {
-  max-width: 1040px;
+  max-width: 1020px;
   margin: 0 auto;
   padding: 0 20px;
 }
 
 .prose {
   max-width: 68ch;
-  color: var(--muted);
+  color: var(--ink);
 }
 
 .prose p {
@@ -114,7 +130,7 @@ a:hover {
 .prose ul, .prose ol {
   margin: 0 0 1.5em;
   padding-left: 1.4em;
-  color: var(--muted);
+  color: var(--ink);
 }
 
 .prose li {
@@ -125,21 +141,27 @@ a:hover {
   color: var(--ink);
 }
 
+/* Black header bar, GOV.UK style */
+header {
+  background: var(--black);
+  border-bottom: 10px solid var(--blue);
+}
+
 nav {
   display: flex;
   gap: 22px;
   align-items: center;
   flex-wrap: wrap;
   padding: calc(14px + env(safe-area-inset-top, 0)) 0 14px;
-  font: 600 0.95rem var(--head);
+  font: 700 1rem var(--head);
 }
 
 nav .brand {
   margin-right: auto;
-  font-weight: 800;
-  font-size: 1.05rem;
+  font-weight: 700;
+  font-size: 1.3rem;
   text-decoration: none;
-  color: var(--ink);
+  color: #ffffff;
   display: inline-flex;
   align-items: center;
 }
@@ -148,32 +170,38 @@ nav .brand i {
   font-style: normal;
   background: var(--plate);
   color: #111;
-  border-radius: 6px;
+  border-radius: 4px;
   padding: 2px 7px;
   margin-right: 8px;
 }
 
 nav a {
   text-decoration: none;
-  color: var(--muted);
+  color: #ffffff;
   min-height: 44px;
   display: inline-flex;
   align-items: center;
 }
 
 nav a:hover, nav a[aria-current="page"] {
-  color: var(--ink);
+  color: #ffffff;
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+}
+
+nav a:visited {
+  color: #ffffff;
 }
 
 .hero {
-  padding: 56px 0 76px;
+  padding: 48px 0 60px;
 }
 
 .hero p.lead {
-  font-size: 1.25rem;
+  font-size: 1.3rem;
   max-width: 54ch;
   margin: 0 0 34px;
-  color: var(--muted);
+  color: var(--ink);
 }
 
 /* Number Plate Form */
@@ -189,18 +217,17 @@ form.check {
   display: flex;
   align-items: stretch;
   border: 3px solid #111;
-  border-radius: 12px;
+  border-radius: 8px;
   background: var(--plate);
   overflow: hidden;
   min-width: min(100%, 340px);
   flex: 0 1 400px;
-  box-shadow: 0 0 0 1px rgba(255, 200, 0, 0.5), 0 0 44px rgba(255, 200, 0, 0.3);
 }
 
 .plate .gb {
   background: #0a3a9c;
   color: #fff;
-  font: 800 0.8rem var(--head);
+  font: 700 0.8rem var(--head);
   display: flex;
   align-items: flex-end;
   justify-content: center;
@@ -216,7 +243,7 @@ form.check {
   color: #111;
   text-transform: uppercase;
   text-align: center;
-  font: 800 2.3rem var(--head);
+  font: 700 2.3rem var(--head);
   letter-spacing: 0.06em;
   padding: 12px 8px;
 }
@@ -228,10 +255,12 @@ form.check {
 
 .plate input:focus-visible {
   outline: none;
+  background: transparent;
+  box-shadow: none;
 }
 
 .plate:focus-within {
-  box-shadow: 0 0 0 3px var(--cyan), 0 0 54px rgba(61, 224, 255, 0.45);
+  box-shadow: 0 0 0 3px var(--focus), 0 0 0 6px var(--black);
 }
 
 .plate:after {
@@ -241,8 +270,7 @@ form.check {
   bottom: 0;
   width: 6px;
   left: -10%;
-  background: var(--cyan);
-  box-shadow: 0 0 22px 8px rgba(61, 224, 255, 0.7);
+  background: var(--blue);
   opacity: 0;
   pointer-events: none;
 }
@@ -257,11 +285,12 @@ form.check {
 }
 
 button.go {
-  font: 800 1.05rem var(--head);
-  background: var(--cyan);
-  color: #04121c;
+  font: 700 1.15rem var(--head);
+  background: var(--green);
+  color: #ffffff;
   border: 0;
-  border-radius: 12px;
+  border-radius: 0;
+  box-shadow: 0 2px 0 #002d18;
   padding: 0 28px;
   min-height: 62px;
   cursor: pointer;
@@ -271,7 +300,7 @@ button.go {
 }
 
 button.go:hover {
-  filter: brightness(1.1);
+  background: var(--green-dark);
 }
 
 /* Compact checker for inner pages */
@@ -296,28 +325,26 @@ form.check-compact .plate input {
 form.check-compact button.go {
   min-height: 48px;
   padding: 0 22px;
-  font-size: 0.95rem;
+  font-size: 1rem;
 }
 
 .note {
-  font-size: 0.95rem;
+  font-size: 1rem;
   color: var(--muted);
   margin: 16px 0 0;
   max-width: 60ch;
 }
 
 .note a {
-  color: var(--cyan);
+  color: var(--blue);
 }
 
 #result, .checker-result {
   display: none;
   margin-top: 28px;
-  background: var(--panel);
+  background: var(--grey);
   border: 1px solid var(--line);
-  border-radius: 14px;
   padding: 20px;
-  backdrop-filter: blur(8px);
 }
 
 #result.on, .checker-result.on {
@@ -334,9 +361,9 @@ form.check-compact button.go {
 }
 
 .tag {
-  font: 800 0.8rem var(--head);
+  font: 700 0.85rem var(--head);
   padding: 2px 10px;
-  border-radius: 99px;
+  border-radius: 0;
   border: 2px solid currentColor;
   display: inline-block;
 }
@@ -347,7 +374,7 @@ form.check-compact button.go {
 .mono { font-family: var(--mono); }
 
 section {
-  padding: 68px 0;
+  padding: 56px 0;
   border-top: 1px solid var(--line);
 }
 
@@ -359,20 +386,19 @@ section {
 }
 
 .tile {
-  background: var(--panel);
+  background: #ffffff;
   border: 1px solid var(--line);
-  border-radius: 14px;
   padding: 20px;
 }
 
 .tile h3 {
-  color: var(--cyan);
+  color: var(--ink);
   margin-top: 0;
 }
 
 .tile p {
   margin: 0;
-  color: var(--muted);
+  color: var(--ink);
 }
 
 .grades {
@@ -388,12 +414,11 @@ section {
   padding: 14px 18px;
   border: 1px solid var(--line);
   border-left: 5px solid currentColor;
-  border-radius: 10px;
-  background: var(--panel);
+  background: #ffffff;
 }
 
 .grade b {
-  font: 800 1rem var(--head);
+  font: 700 1rem var(--head);
   min-width: 96px;
 }
 
@@ -416,9 +441,8 @@ section {
 }
 
 .chart {
-  background: var(--panel);
+  background: #ffffff;
   border: 1px solid var(--line);
-  border-radius: 14px;
   padding: 16px;
 }
 
@@ -430,15 +454,14 @@ section {
 
 .flag {
   padding: 12px 16px;
-  border-left: 4px solid var(--fail);
-  background: rgba(255, 107, 107, 0.12);
-  border-radius: 0 10px 10px 0;
-  font-weight: 600;
+  border-left: 5px solid var(--fail);
+  background: #ffffff;
+  font-weight: 700;
   color: var(--ink);
 }
 
 .cap {
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   color: var(--muted);
 }
 
@@ -446,26 +469,21 @@ table {
   border-collapse: collapse;
   width: 100%;
   margin-top: 22px;
-  background: var(--panel);
-  border-radius: 12px;
-  overflow: hidden;
+  background: #ffffff;
 }
 
 th, td {
   text-align: left;
-  padding: 13px 16px;
+  padding: 12px 16px 12px 0;
   border-bottom: 1px solid var(--line);
   vertical-align: top;
 }
 
 th {
   font-family: var(--head);
+  font-weight: 700;
   width: 32%;
-  color: var(--cyan);
-}
-
-tr:last-child th, tr:last-child td {
-  border-bottom: 0;
+  color: var(--ink);
 }
 
 details {
@@ -478,51 +496,55 @@ details:last-child {
 }
 
 summary {
-  font: 600 1.1rem var(--head);
+  font: 400 1.15rem var(--head);
   cursor: pointer;
-  color: var(--ink);
+  color: var(--blue);
+  text-decoration: underline;
   min-height: 44px;
   display: flex;
   align-items: center;
 }
 
+summary:hover {
+  color: var(--blue-dark);
+}
+
 details p {
   margin: 0.6em 0 0;
   max-width: 66ch;
-  color: var(--muted);
+  color: var(--ink);
 }
 
 /* Page Headers & Breadcrumbs */
 .page-header {
-  padding: 48px 0 24px;
+  padding: 40px 0 24px;
 }
 
 .breadcrumbs {
   display: flex;
   gap: 8px;
   align-items: center;
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   color: var(--muted);
   margin-bottom: 24px;
   flex-wrap: wrap;
 }
 
 .breadcrumbs a {
-  color: var(--muted);
-  text-decoration: none;
+  color: var(--ink);
+  text-decoration: underline;
 }
 
 .breadcrumbs a:hover {
-  color: var(--cyan);
+  color: var(--blue-dark);
 }
 
 .breadcrumbs span[aria-hidden="true"] {
   color: var(--muted);
-  opacity: 0.5;
 }
 
 .meta-line {
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   color: var(--muted);
   margin-bottom: 28px;
 }
@@ -530,21 +552,20 @@ details p {
 .sources {
   margin-top: 48px;
   padding: 24px;
-  background: var(--panel);
+  background: var(--grey);
   border: 1px solid var(--line);
-  border-radius: 14px;
 }
 
 .sources h3 {
   margin-top: 0;
-  font-size: 1.05rem;
-  color: var(--cyan);
+  font-size: 1.15rem;
+  color: var(--ink);
 }
 
 .sources ul {
   margin: 0;
   padding-left: 1.3em;
-  color: var(--muted);
+  color: var(--ink);
 }
 
 .sources li {
@@ -570,9 +591,8 @@ details p {
 
 .related-card {
   flex: 1 1 240px;
-  background: var(--panel);
+  background: #ffffff;
   border: 1px solid var(--line);
-  border-radius: 12px;
   padding: 16px 20px;
   text-decoration: none;
   color: var(--ink);
@@ -580,26 +600,30 @@ details p {
 }
 
 .related-card:hover {
-  border-color: var(--cyan);
+  border-color: var(--blue);
 }
 
 .related-card strong {
   display: block;
   font-family: var(--head);
-  color: var(--cyan);
+  color: var(--blue);
+  text-decoration: underline;
   margin-bottom: 4px;
 }
 
 .related-card span {
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   color: var(--muted);
 }
 
+/* Grey footer band, GOV.UK style */
 footer {
-  padding: 40px 0 48px;
-  font-size: 0.95rem;
-  color: var(--muted);
+  background: var(--grey);
   border-top: 1px solid var(--line);
+  padding: 40px 0 48px;
+  font-size: 1rem;
+  color: var(--ink);
+  margin-top: 56px;
 }
 
 footer ul {
@@ -612,18 +636,25 @@ footer ul {
 }
 
 footer a {
-  color: var(--muted);
-  text-decoration: none;
+  color: var(--ink);
+  text-decoration: underline;
   min-height: 44px;
   display: inline-flex;
   align-items: center;
 }
 
 footer a:hover {
+  color: var(--blue-dark);
+}
+
+footer a:visited {
   color: var(--ink);
 }
 
 @media (max-width: 640px) {
+  body {
+    font-size: 17px;
+  }
   table, thead, tbody, th, td, tr {
     display: block;
   }
@@ -643,7 +674,7 @@ footer a:hover {
     padding: 0 16px;
   }
   .hero {
-    padding: 36px 0 48px;
+    padding: 32px 0 44px;
   }
   form.check {
     flex-direction: column;
@@ -674,35 +705,29 @@ footer a:hover {
   }
 }
 
-/* Article / page hero images (added 2026-10-30) */
+/* Article / page hero images */
 .article-hero { margin: 0 0 32px; }
-.article-hero img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid rgba(0, 229, 255, 0.25); box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45); }
+.article-hero img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
 
-/* Table of contents (added 2026-11-25) */
-.toc{background:#f4f7f7;border:1px solid #d8e2e2;border-radius:10px;padding:16px 20px;margin:22px 0}
-.toc-title{font-weight:700;margin:0 0 8px;font-size:1.02rem}
+/* Table of contents */
+.toc{background:var(--grey);border:1px solid var(--line);padding:16px 20px;margin:22px 0;color:var(--ink)}
+.toc-title{font-weight:700;margin:0 0 8px;font-size:1.05rem}
 .toc ul{margin:0;padding-left:20px}
 .toc li{margin:4px 0}
-.toc a{text-decoration:none}
-.toc a:hover{text-decoration:underline}
-h2{scroll-margin-top:90px}
+.toc a{color:var(--blue)}
+.toc a:hover{text-decoration:underline;text-decoration-thickness:3px}
 
-/* Infographic figures (added 2026-11-25) */
-.infographic{margin:22px 0;background:#fff;border:1px solid #d8e2e2;border-radius:10px;padding:18px}
+/* Infographic figures */
+.infographic{margin:22px 0;background:#fff;border:1px solid var(--line);padding:18px;color:var(--ink)}
 .infographic svg{width:100%;height:auto;display:block}
-.infographic figcaption{font-size:.9rem;color:#4a5a5a;margin-top:10px}
-
-/* MOT is a dark theme: force dark text inside the light ToC/infographic cards */
-.toc,.toc .toc-title{color:#16323f}
-.toc a{color:#0b5cad}
-.infographic{color:#16323f}
+.infographic figcaption{font-size:.95rem;color:var(--muted);margin-top:10px}
 .ig-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.ig-block{border:1px solid #d8e2e2;border-radius:8px;padding:12px 14px;background:#f9fbfb}
-.ig-big{font-size:1.2rem;font-weight:800;display:block;margin-bottom:4px;color:#0b3b3b}
-.ig-block p{margin:0;font-size:.93rem}
+.ig-block{border:1px solid var(--line);padding:12px 14px;background:var(--grey)}
+.ig-big{font-size:1.25rem;font-weight:700;display:block;margin-bottom:4px;color:var(--ink)}
+.ig-block p{margin:0;font-size:.98rem}
 @media (max-width:520px){.ig-grid{grid-template-columns:1fr}}
 
-/* Live checker (added 2026-11-26) */
+/* Live checker */
 .wecheck {
   list-style: none;
   display: flex;
@@ -710,12 +735,12 @@ h2{scroll-margin-top:90px}
   gap: 8px 18px;
   margin: 22px 0 0;
   padding: 0;
-  font-size: 0.98rem;
+  font-size: 1rem;
 }
 .wecheck li::before {
   content: "✓";
-  color: var(--cyan);
-  font-weight: 800;
+  color: var(--green);
+  font-weight: 700;
   margin-right: 7px;
 }
 .chk-title { margin: 0 0 6px; }
@@ -728,35 +753,34 @@ h2{scroll-margin-top:90px}
 }
 .chk-card {
   border: 1px solid var(--line);
-  border-radius: 12px;
   padding: 14px 16px;
   display: flex;
   flex-direction: column;
   gap: 2px;
-  background: rgba(255, 255, 255, 0.02);
+  background: #ffffff;
 }
 .chk-label {
-  font: 800 0.75rem var(--head);
-  letter-spacing: 0.12em;
+  font: 700 0.8rem var(--head);
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--muted);
 }
-.chk-big { font: 800 1.55rem var(--head); line-height: 1.15; }
-.chk-sub { color: var(--muted); font-size: 0.95rem; }
+.chk-big { font: 700 1.55rem var(--head); line-height: 1.15; }
+.chk-sub { color: var(--muted); font-size: 0.98rem; }
 .chk-attr { margin-top: 14px; }
 
-/* Checker extras (2026-11-26) */
+/* Checker extras */
 .mileage-chart { width: 100%; height: auto; display: block; }
 .chk-chart { margin: 16px 0 6px; }
 .cal-btn {
   margin-top: 14px;
   background: none;
-  border: 1px solid var(--cyan);
-  color: var(--cyan);
-  border-radius: 99px;
+  border: 2px solid var(--green);
+  color: var(--green);
+  border-radius: 0;
   padding: 9px 18px;
-  font: 600 0.95rem var(--head);
+  font: 700 1rem var(--head);
   cursor: pointer;
 }
-.cal-btn:hover { background: rgba(61, 224, 255, 0.12); }
-.tryline a { color: var(--cyan); font-weight: 600; }
+.cal-btn:hover { background: var(--grey); }
+.tryline a { color: var(--blue); font-weight: 700; }
