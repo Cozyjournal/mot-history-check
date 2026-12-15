@@ -348,3 +348,61 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 });
+
+/* Pop-up menu: Menu button + overlay, grouped links (all pages) */
+document.addEventListener("DOMContentLoaded", () => {
+  const nav = document.querySelector("header nav");
+  if (!nav || document.querySelector(".menu-btn")) return;
+  const script = document.querySelector('script[src*="assets/js/site.js"]');
+  const base = script ? script.getAttribute("src").replace("assets/js/site.js", "") : "";
+  const groups = [
+    ["Checkers", [["MOT check", "mot-check/"], ["Car tax check", "car-tax-check/"]]],
+    ["Costs and booking", [["MOT cost", "mot-cost/"], ["How to book an MOT", "how-to-book-an-mot-test/"], ["MOT near me", "mot-near-me/"]]],
+    ["Guides", [["How to check MOT history", "how-to-check-mot-history/"], ["When is my MOT due?", "when-is-my-mot-due/"], ["Failure reasons", "mot-failure-reasons/"], ["Advisories explained", "mot-advisories-explained/"]]],
+    ["Help", [["FAQ", "faq/"], ["Contact", "contact/"], ["About", "about/"]]]
+  ];
+  const btn = document.createElement("button");
+  btn.className = "menu-btn"; btn.type = "button";
+  btn.setAttribute("aria-haspopup", "dialog"); btn.setAttribute("aria-expanded", "false");
+  btn.textContent = "☰ Menu";
+  nav.appendChild(btn);
+  const overlay = document.createElement("div");
+  overlay.className = "menu-overlay";
+  const panel = document.createElement("div");
+  panel.className = "menu-panel"; panel.setAttribute("role", "dialog");
+  panel.setAttribute("aria-modal", "true"); panel.setAttribute("aria-label", "Site menu");
+  const close = document.createElement("button");
+  close.className = "menu-close"; close.type = "button";
+  close.setAttribute("aria-label", "Close menu"); close.textContent = "✕";
+  const title = document.createElement("h2"); title.textContent = "Menu";
+  panel.append(close, title);
+  groups.forEach(([name, links]) => {
+    const g = document.createElement("div"); g.className = "menu-group";
+    const h = document.createElement("h3"); h.textContent = name; g.appendChild(h);
+    const wrap = document.createElement("div"); wrap.className = "menu-links";
+    links.forEach(([label, href]) => {
+      const a = document.createElement("a"); a.href = base + href; a.textContent = label; wrap.appendChild(a);
+    });
+    g.appendChild(wrap); panel.appendChild(g);
+  });
+  overlay.appendChild(panel); document.body.appendChild(overlay);
+  let lastFocus = null;
+  const open = () => { lastFocus = document.activeElement; overlay.classList.add("on");
+    btn.setAttribute("aria-expanded", "true"); document.body.style.overflow = "hidden"; close.focus(); };
+  const shut = () => { overlay.classList.remove("on");
+    btn.setAttribute("aria-expanded", "false"); document.body.style.overflow = "";
+    if (lastFocus) lastFocus.focus(); };
+  btn.addEventListener("click", open);
+  close.addEventListener("click", shut);
+  overlay.addEventListener("click", e => { if (e.target === overlay) shut(); });
+  document.addEventListener("keydown", e => {
+    if (!overlay.classList.contains("on")) return;
+    if (e.key === "Escape") shut();
+    if (e.key === "Tab") {
+      const f = panel.querySelectorAll("button, a[href]");
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+});
