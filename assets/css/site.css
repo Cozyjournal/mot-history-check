@@ -1,29 +1,29 @@
-/* MOT History Check - GOV.UK-inspired light theme (Option A, 2026-12-16)
-   Palette: black header #0B0C0C, white bg, text #0B0C0C, links #1D70B8,
-   green button #00703C, grey band #F3F2F1, yellow focus #FFDD00, plate #FFC800.
+/* MOT History Check - Light teal theme (Option C, chosen 2026-12-16)
+   Palette: white header, soft light bg #F6F8FA, navy headings #0A2463,
+   teal links/buttons #0E7C86, white cards, yellow focus #FFDD00, plate #FFC800.
    Independent guide: no crown logo, no official GOV.UK branding. */
 :root {
-  --black: #0b0c0c;
-  --ink: #0b0c0c;
-  --muted: #505a5f;
-  --blue: #1d70b8;
-  --blue-dark: #003078;
-  --green: #00703c;
-  --green-dark: #005a30;
-  --grey: #f3f2f1;
-  --line: #b1b4b6;
+  --black: #0a2463;
+  --ink: #16283f;
+  --muted: #4c6076;
+  --blue: #0b6e7a;
+  --blue-dark: #084e57;
+  --green: #0e7c86;
+  --green-dark: #0a5f67;
+  --grey: #eef4f5;
+  --line: #d5e1e4;
   --focus: #ffdd00;
   --plate: #ffc800;
   --pass: #00703c;
-  --fail: #d4351c;
+  --fail: #c62f1d;
   --warn: #935705;
   --head: Arial, Helvetica, sans-serif;
   --body: Arial, Helvetica, sans-serif;
   --mono: ui-monospace, Consolas, "Liberation Mono", monospace;
   /* legacy variable names kept for inline styles */
-  --void: #ffffff;
-  --panel: #f3f2f1;
-  --cyan: #1d70b8;
+  --void: #f6f8fa;
+  --panel: #ffffff;
+  --cyan: #0e7c86;
   box-sizing: border-box;
 }
 
@@ -34,7 +34,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 70px;
-  background: #ffffff;
+  background: #f6f8fa;
 }
 
 body {
@@ -42,14 +42,14 @@ body {
   color: var(--ink);
   font: 19px/1.47 var(--body);
   padding-bottom: env(safe-area-inset-bottom, 0);
-  background: #ffffff;
+  background: #f6f8fa;
 }
 
 h1, h2, h3, h4 {
   font-family: var(--head);
   line-height: 1.15;
   margin: 0 0 0.5em;
-  color: var(--ink);
+  color: #0a2463;
 }
 
 h1 {
@@ -81,7 +81,7 @@ a:hover {
 }
 
 a:visited {
-  color: #4c2c92;
+  color: #5b4a8a;
 }
 
 :focus-visible {
@@ -141,10 +141,10 @@ a:visited {
   color: var(--ink);
 }
 
-/* Black header bar, GOV.UK style */
+/* White header with teal rule (Option C) */
 header {
-  background: var(--black);
-  border-bottom: 10px solid var(--blue);
+  background: #ffffff;
+  border-bottom: 3px solid var(--green);
 }
 
 nav {
@@ -161,7 +161,7 @@ nav .brand {
   font-weight: 700;
   font-size: 1.3rem;
   text-decoration: none;
-  color: #ffffff;
+  color: #0a2463;
   display: inline-flex;
   align-items: center;
 }
@@ -176,21 +176,22 @@ nav .brand i {
 }
 
 nav a {
-  text-decoration: none;
-  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  color: var(--blue);
   min-height: 44px;
   display: inline-flex;
   align-items: center;
 }
 
 nav a:hover, nav a[aria-current="page"] {
-  color: #ffffff;
+  color: var(--blue-dark);
   text-decoration: underline;
   text-decoration-thickness: 3px;
 }
 
 nav a:visited {
-  color: #ffffff;
+  color: var(--blue);
 }
 
 .hero {
@@ -289,8 +290,8 @@ button.go {
   background: var(--green);
   color: #ffffff;
   border: 0;
-  border-radius: 0;
-  box-shadow: 0 2px 0 #002d18;
+  border-radius: 10px;
+  box-shadow: 0 2px 0 #07454b;
   padding: 0 28px;
   min-height: 62px;
   cursor: pointer;
@@ -342,8 +343,9 @@ form.check-compact button.go {
 #result, .checker-result {
   display: none;
   margin-top: 28px;
-  background: var(--grey);
+  background: #ffffff;
   border: 1px solid var(--line);
+  border-radius: 14px;
   padding: 20px;
 }
 
@@ -388,6 +390,7 @@ section {
 .tile {
   background: #ffffff;
   border: 1px solid var(--line);
+  border-radius: 14px;
   padding: 20px;
 }
 
@@ -443,6 +446,7 @@ section {
 .chart {
   background: #ffffff;
   border: 1px solid var(--line);
+  border-radius: 14px;
   padding: 16px;
 }
 
@@ -593,6 +597,7 @@ details p {
   flex: 1 1 240px;
   background: #ffffff;
   border: 1px solid var(--line);
+  border-radius: 14px;
   padding: 16px 20px;
   text-decoration: none;
   color: var(--ink);
@@ -616,7 +621,7 @@ details p {
   color: var(--muted);
 }
 
-/* Grey footer band, GOV.UK style */
+/* Soft footer band (Option C) */
 footer {
   background: var(--grey);
   border-top: 1px solid var(--line);
@@ -707,7 +712,7 @@ footer a:visited {
 
 /* Article / page hero images */
 .article-hero { margin: 0 0 32px; }
-.article-hero img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+.article-hero img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 16px; }
 
 /* Table of contents */
 .toc{background:var(--grey);border:1px solid var(--line);padding:16px 20px;margin:22px 0;color:var(--ink)}
@@ -753,6 +758,7 @@ footer a:visited {
 }
 .chk-card {
   border: 1px solid var(--line);
+  border-radius: 12px;
   padding: 14px 16px;
   display: flex;
   flex-direction: column;
@@ -777,7 +783,7 @@ footer a:visited {
   background: none;
   border: 2px solid var(--green);
   color: var(--green);
-  border-radius: 0;
+  border-radius: 10px;
   padding: 9px 18px;
   font: 700 1rem var(--head);
   cursor: pointer;
