@@ -406,3 +406,42 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 });
+
+/* All guides popup: clones the grouped footer links into a panel */
+document.addEventListener("DOMContentLoaded", () => {
+  const btn = document.querySelector(".all-guides-btn");
+  const grid = document.querySelector(".foot-grid");
+  if (!btn || !grid) return;
+  const overlay = document.createElement("div");
+  overlay.className = "guides-overlay";
+  const panel = document.createElement("div");
+  panel.className = "guides-panel"; panel.setAttribute("role", "dialog");
+  panel.setAttribute("aria-modal", "true"); panel.setAttribute("aria-label", "All guides");
+  const close = document.createElement("button");
+  close.className = "guides-close"; close.type = "button";
+  close.setAttribute("aria-label", "Close all guides"); close.textContent = "✕";
+  const title = document.createElement("h2"); title.textContent = "All guides";
+  const clone = document.createElement("div");
+  clone.className = "guides-grid"; clone.innerHTML = grid.innerHTML;
+  panel.append(close, title, clone);
+  overlay.appendChild(panel); document.body.appendChild(overlay);
+  let lastFocus = null;
+  const open = () => { lastFocus = document.activeElement; overlay.classList.add("on");
+    btn.setAttribute("aria-expanded", "true"); document.body.style.overflow = "hidden"; close.focus(); };
+  const shut = () => { overlay.classList.remove("on");
+    btn.setAttribute("aria-expanded", "false"); document.body.style.overflow = "";
+    if (lastFocus) lastFocus.focus(); };
+  btn.addEventListener("click", open);
+  close.addEventListener("click", shut);
+  overlay.addEventListener("click", e => { if (e.target === overlay) shut(); });
+  document.addEventListener("keydown", e => {
+    if (!overlay.classList.contains("on")) return;
+    if (e.key === "Escape") shut();
+    if (e.key === "Tab") {
+      const f = panel.querySelectorAll("button, a[href]");
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+});
