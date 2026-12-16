@@ -838,3 +838,20 @@ footer .foot-col a:visited{color:#243b57}
 .guides-grid a:hover{border-color:var(--green);color:var(--green-dark)}
 @media(max-width:900px){.foot-grid{grid-template-columns:repeat(3,1fr)}.guides-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.foot-top{flex-direction:column}.all-guides-btn{width:100%}.foot-grid{grid-template-columns:1fr 1fr;gap:20px}.guides-grid{grid-template-columns:1fr}.guides-panel{padding:20px}.foot-bottom{flex-direction:column}}
+
+/* Engagement: next-step CTA, quick links, related guides (2026-12-16) */
+.next-step{background:#e6f4f4;border:2px solid #0E7C86;border-radius:16px;padding:18px 20px;margin:22px 0;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.next-step p{margin:0;font-size:1.02rem}.next-step strong{color:#0b3b4d}
+.next-step a.btn{background:#0E7C86;color:#fff;font-weight:800;text-decoration:none;padding:14px 20px;border-radius:12px;white-space:nowrap;min-height:52px;display:inline-flex;align-items:center}
+.next-step a.btn:hover{background:#0a5f67}
+.quick-links{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;margin:0 0 8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.quick-links::-webkit-scrollbar{display:none}
+.quick-links a{flex:0 0 auto;background:#fff;border:1.5px solid #0E7C86;color:#0b5a63;font-weight:700;text-decoration:none;padding:10px 14px;border-radius:999px;font-size:.95rem}
+.quick-links a:hover{background:#e6f4f4}
+.related-guides{background:#f4fafa;border:1px solid var(--line);border-radius:16px;padding:20px;margin:34px 0}
+.related-guides h2{margin-top:0}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.related-grid a{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink);font-weight:700}
+.related-grid a span{display:block;font-weight:400;color:#456;font-size:.93rem;margin-top:4px}
+.related-grid a:hover{border-color:#0E7C86}
+@media(max-width:640px){.next-step{padding:16px}.next-step a.btn{width:100%;justify-content:center;font-size:1.05rem}.related-grid{grid-template-columns:1fr 1fr}.related-grid a{padding:12px}}
