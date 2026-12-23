@@ -259,12 +259,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mot-history-check.com/mot-failure-points/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://mot-history-check.com/mot-administration/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -272,12 +266,6 @@
   </url>
   <url>
     <loc>https://mot-history-check.com/vt32-form/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://mot-history-check.com/mot-checklist/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
